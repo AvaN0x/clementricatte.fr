@@ -81,11 +81,11 @@ export function ProjectModal({
         <DialogTrigger className={cn(modalTriggerClass, className)}>
           {children}
         </DialogTrigger>
-        <DialogContent className="flex flex-col max-w-2xl lg:max-w-screen-lg max-h-[85vh]">
+        <DialogContent className="flex flex-col max-w-2xl lg:max-w-(--breakpoint-lg) max-h-[85vh]">
           <DialogHeader
             className={cn(
               project.modal &&
-                "relative after:content-[''] after:absolute after:-bottom-3 after:inset-x-8 after:mb-2 after:h-[1px] after:bg-border/50"
+                "relative after:content-[''] after:absolute after:-bottom-3 after:inset-x-8 after:mb-2 after:h-px after:bg-border/50"
             )}
           >
             <DialogTitle>
@@ -121,11 +121,11 @@ export function ProjectModal({
       <DrawerTrigger className={cn(modalTriggerClass, className)}>
         {children}
       </DrawerTrigger>
-      <DrawerContent className="max-w-screen-lg mx-auto max-h-[85vh] pb-10 focus-visible:outline-none">
+      <DrawerContent className="max-w-(--breakpoint-lg) mx-auto max-h-[85vh] pb-10 focus-visible:outline-hidden">
         <DrawerHeader
           className={cn(
             project.modal &&
-              "relative after:content-[''] after:absolute after:bottom-0 after:inset-x-8 after:mb-2 after:h-[1px] after:bg-border/50"
+              "relative after:content-[''] after:absolute after:bottom-0 after:inset-x-8 after:mb-2 after:h-px after:bg-border/50"
           )}
         >
           <div className="flex w-full gap-2 mb-2">

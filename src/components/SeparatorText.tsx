@@ -13,15 +13,15 @@ export const SeparatorText = ({
       <Separator
         decorative
         className={cn(
-          "flex-grow w-auto bg-primary dark:bg-primary/75",
+          "grow w-auto bg-primary dark:bg-primary/75",
           separatorClassName
         )}
       />
-      <div className="flex-shrink mx-4">{children}</div>
+      <div className="shrink mx-4">{children}</div>
       <Separator
         decorative
         className={cn(
-          "flex-grow w-auto bg-primary dark:bg-primary/75",
+          "grow w-auto bg-primary dark:bg-primary/75",
           separatorClassName
         )}
       />

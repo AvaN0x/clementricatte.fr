@@ -55,7 +55,7 @@ const AboutSection = () => {
   return (
     <section
       id={SECTION_ABOUT_ID}
-      className="max-w-screen-lg mx-auto px-4 md:px-8 py-8 min-h-[60vh] flex items-center scroll-mt-12 "
+      className="max-w-(--breakpoint-lg) mx-auto px-4 md:px-8 py-8 min-h-[60vh] flex items-center scroll-mt-12 "
     >
       <div className="grid sm:grid-cols-12 gap-8 items-center">
         <div className="sm:col-span-8 text-justify">
@@ -146,9 +146,9 @@ const AboutSection = () => {
           <Image
             src={profilePic}
             alt="Photo de Clément RICATTE"
-            className="w-1/3 sm:w-full rounded-sm border border-1 border-primary"
+            className="w-1/3 sm:w-full rounded-sm border border border-primary"
           />
-          <div className="-z-[1] absolute bg-primary/10 dark:bg-primary/25 inset-0 blur-3xl rotate-12 scale-125"></div>
+          <div className="-z-1 absolute bg-primary/10 dark:bg-primary/25 inset-0 blur-3xl rotate-12 scale-125"></div>
         </div>
       </div>
     </section>
@@ -159,7 +159,7 @@ const PresentationSection = () => {
   return (
     <section
       id={SECTION_PRESENTATION_ID}
-      className="max-w-screen-lg mx-auto px-4 md:px-8 py-8 scroll-mt-12"
+      className="max-w-(--breakpoint-lg) mx-auto px-4 md:px-8 py-8 scroll-mt-12"
     >
       <SeparatorText>
         <h2>Présentation</h2>
@@ -207,7 +207,7 @@ const ProjectsSection = () => {
   return (
     <section
       id={SECTION_PROJECTS_ID}
-      className="max-w-screen-lg mx-auto px-4 md:px-8 py-8 scroll-mt-12"
+      className="max-w-(--breakpoint-lg) mx-auto px-4 md:px-8 py-8 scroll-mt-12"
     >
       <SeparatorText>
         <h2>Projets</h2>

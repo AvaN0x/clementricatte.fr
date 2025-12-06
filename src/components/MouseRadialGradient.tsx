@@ -15,7 +15,7 @@ export default function MouseRadialGradient({
     <div ref={ref} className={cn("relative", className)}>
       {lastInside && (
         <div
-          className="-z-[1] pointer-events-none absolute inset-px transition duration-300 transform-gpu max-w-full "
+          className="-z-1 pointer-events-none absolute inset-px transition duration-300 transform-gpu max-w-full "
           style={{
             background: `radial-gradient(500px at ${lastInside.x}px ${lastInside.y}px, var(--mouse-radial-gradient-color), transparent 75%)`,
           }}

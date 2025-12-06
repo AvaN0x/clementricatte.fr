@@ -26,8 +26,8 @@ import { HeaderMenu } from "@/components/header/Menu";
 
 export function Header() {
   return (
-    <header className="py-2 sticky top-0 backdrop-blur-sm bg-foreground/5 dark:bg-background/30 z-[1] h-12 border-b border-b-primary/50">
-      <div className="max-w-screen-xl mx-auto flex align-middle justify-between px-2 ">
+    <header className="py-2 sticky top-0 backdrop-blur-xs bg-foreground/5 dark:bg-background/30 z-1 h-12 border-b border-b-primary/50">
+      <div className="max-w-(--breakpoint-xl) mx-auto flex align-middle justify-between px-2 ">
         <NavigationMenu delayDuration={2000}>
           <NavigationMenuList>
             <NavigationMenuItem className="min-[570px]:hidden">
@@ -39,7 +39,7 @@ export function Header() {
                 className={navigationMenuTriggerStyle()}
                 href="/"
               >
-                <Logo className="size-5 rounded-sm mr-2 border border-1 border-primary" />
+                <Logo className="size-5 rounded-sm mr-2 border border border-primary" />
                 <span>AvaN0x</span>
               </NavigationMenuLink>
             </NavigationMenuItem>

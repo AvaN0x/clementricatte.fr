@@ -30,13 +30,13 @@ export default function Home() {
 
 const ContactSection = () => {
   return (
-    <section className="max-w-screen-md mx-auto px-4 md:px-8 py-8 flex flex-col justify-center items-stretch scroll-mt-12 relative ">
+    <section className="max-w-(--breakpoint-md) mx-auto px-4 md:px-8 py-8 flex flex-col justify-center items-stretch scroll-mt-12 relative ">
       <div className="flex mb-4 md:mb-8 relative gap-4">
         <div className="relative">
           <Image
             src={profilePic}
             alt="Photo de Clément RICATTE"
-            className="w-16 max-w-16 rounded-sm border border-1 border-primary"
+            className="w-16 max-w-16 rounded-sm border border border-primary"
           />
         </div>
         <div>
@@ -46,7 +46,7 @@ const ContactSection = () => {
             de l&apos;un de mes réseaux sociaux.
           </p>
         </div>
-        <div className="-z-[1] absolute bg-primary/10 dark:bg-primary/15 inset-0 blur-2xl -rotate-3 scale-125"></div>
+        <div className="-z-1 absolute bg-primary/10 dark:bg-primary/15 inset-0 blur-2xl -rotate-3 scale-125"></div>
       </div>
       <div className="flex gap-2 sm:gap-8 flex-col-reverse sm:flex-row-reverse">
         <div className="flex-1 text-justify">

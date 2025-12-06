@@ -50,7 +50,7 @@ export function ProjectCard({
               "transform-gpu transition-all duration-300",
               "max-md:whitespace-nowrap",
               "md:items-center md:w-0 md:opacity-0 md:-translate-x-10 md:overflow-hidden",
-              "md:group-hover:min-w-[5.5rem] md:group-hover:w-[5.5rem] md:group-hover:opacity-100 md:group-hover:translate-x-0"
+              "md:group-hover:min-w-22 md:group-hover:w-22 md:group-hover:opacity-100 md:group-hover:translate-x-0"
             )}
           >
             <Badge variant="outline" className="border-primary">
@@ -63,7 +63,7 @@ export function ProjectCard({
               "relative",
               "transform-gpu transition-all duration-300",
               "md:min-w-full md:w-full",
-              "md:group-hover:translate-x-[5.5rem] md:group-hover:opacity-75"
+              "md:group-hover:translate-x-22 md:group-hover:opacity-75"
             )}
           />
         </div>
