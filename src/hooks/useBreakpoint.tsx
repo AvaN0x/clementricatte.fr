@@ -1,12 +1,16 @@
 "use client";
 
 import { useMediaQuery } from "@/hooks/useMediaQuery";
-import resolveConfig from "tailwindcss/resolveConfig";
-import tailwindConfig from "../../tailwind.config";
 
-const { theme } = resolveConfig(tailwindConfig);
-const breakpoints = theme.screens;
+// Tailwind CSS Default Breakpoints
+const tailwindBreakpoints = {
+  sm: "40rem",
+  md: "48rem",
+  lg: "64rem",
+  xl: "80rem",
+  "2xl": "96rem",
+};
 
-export function useBreakpoint(breakpointKey: keyof typeof breakpoints) {
-  return useMediaQuery(`(min-width: ${breakpoints[breakpointKey]})`);
+export function useBreakpoint(breakpointKey: keyof typeof tailwindBreakpoints) {
+  return useMediaQuery(`(min-width: ${tailwindBreakpoints[breakpointKey]})`);
 }

@@ -35,11 +35,11 @@ interface MousePositionRelative extends MousePosition {
 }
 
 export function useRelativeMousePosition(): MousePositionRelative & {
-  ref: RefObject<HTMLDivElement>;
+  ref: RefObject<HTMLDivElement | null>;
 } {
   const mousePosition = useMousePosition();
 
-  const containerRef = useRef<HTMLDivElement>(null);
+  const containerRef = useRef<HTMLDivElement | null>(null);
   const containerSize = useRef<{ w: number; h: number }>({ w: 0, h: 0 });
   const mouseRelativeData = useRef<MousePositionRelative>({
     x: 0,

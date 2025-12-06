@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config = {
-  darkMode: ["class"],
+  darkMode: "class",
   content: [
     "./pages/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
@@ -74,12 +74,6 @@ const config = {
       },
     },
   },
-  safelist: [
-    {
-      pattern: /^block/,
-      variants: ["sm", "md", "lg", "xl", "2xl"],
-    },
-  ],
   plugins: [require("tailwindcss-animate")],
 } satisfies Config;
 

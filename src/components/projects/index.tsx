@@ -20,7 +20,7 @@ export function ProjectCard({
           "bg-card/50 space-y-2 py-4",
           "group flex flex-col",
           "transition-colors duration-300",
-          "hover:border-primary/65",
+          "hover:border-primary/65 hover:cursor-pointer",
           className
         )}
       >

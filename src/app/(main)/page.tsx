@@ -146,7 +146,7 @@ const AboutSection = () => {
           <Image
             src={profilePic}
             alt="Photo de Clément RICATTE"
-            className="w-1/3 sm:w-full rounded-sm border border border-primary"
+            className="w-1/3 sm:w-full rounded-sm border border-primary"
           />
           <div className="-z-1 absolute bg-primary/10 dark:bg-primary/25 inset-0 blur-3xl rotate-12 scale-125"></div>
         </div>

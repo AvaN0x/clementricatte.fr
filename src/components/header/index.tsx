@@ -39,7 +39,7 @@ export function Header() {
                 className={navigationMenuTriggerStyle()}
                 href="/"
               >
-                <Logo className="size-5 rounded-sm mr-2 border border border-primary" />
+                <Logo className="size-5 rounded-sm mr-2 border border-primary" />
                 <span>AvaN0x</span>
               </NavigationMenuLink>
             </NavigationMenuItem>

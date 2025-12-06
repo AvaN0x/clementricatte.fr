@@ -19,7 +19,7 @@ export async function POST(request: Request) {
     return Response.json(
       {
         success: false,
-        error: contactForm.error.errors
+        error: contactForm.error.issues
           .map((e) => e.path + ": " + e.message)
           .join("; "),
       },

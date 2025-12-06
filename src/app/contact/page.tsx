@@ -36,7 +36,7 @@ const ContactSection = () => {
           <Image
             src={profilePic}
             alt="Photo de Clément RICATTE"
-            className="w-16 max-w-16 rounded-sm border border border-primary"
+            className="w-16 max-w-16 rounded-sm border border-primary"
           />
         </div>
         <div>
