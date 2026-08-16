@@ -33,6 +33,7 @@ export function ContactForm() {
   function onSubmit(data: ContactForm) {
     setSubmitting(true);
 
+    // Keep the request promise so toast.promise can reflect each state.
     const request = fetch("/api/contact", {
       method: "post",
       headers: {
@@ -44,11 +45,13 @@ export function ContactForm() {
     toast.promise(request, {
       loading: "Chargement en cours...",
       success: (_data) => {
+        // Reset the form only after a successful send.
         form.reset();
         setSubmitting(false);
         return "Votre message a bien été envoyé. Merci !";
       },
       error(_error) {
+        // Re-enable submission so the user can try again.
         setSubmitting(false);
         return "Une erreur est survenue lors de l'envoi du message. Veuillez réessayer.";
       },
