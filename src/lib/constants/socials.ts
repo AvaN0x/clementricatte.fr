@@ -7,7 +7,7 @@ import {
 
 export const GITHUB_URL = "https://github.com/AvaN0x";
 export const X_URL = "https://x.com/ClemAvaN0x";
-export const DISCORD_URL = "https://discord.gg/7ycE7ePUdR";
+// export const DISCORD_URL = ""; // Disabled.
 export const LINKEDIN_URL = "https://www.linkedin.com/in/clement-ricatte/";
 
 export const SOCIALS = [
@@ -26,9 +26,9 @@ export const SOCIALS = [
     url: X_URL,
     Icon: IconBrandX,
   },
-  {
-    title: "Discord",
-    url: DISCORD_URL,
-    Icon: IconBrandDiscord,
-  },
+  // {
+  //   title: "Discord",
+  //   url: DISCORD_URL,
+  //   Icon: IconBrandDiscord,
+  // },
 ] as const;
