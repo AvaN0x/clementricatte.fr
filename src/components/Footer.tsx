@@ -11,7 +11,6 @@ export function Footer() {
       <div className="max-w-(--breakpoint-xl) mx-auto flex align-middle justify-center px-2 ">
         <ul className="flex gap-y-2 flex-col min-[270px]:flex-row items-center">
           <FooterItemLink href={LICENCE_URL}>{LICENCE_NAME}</FooterItemLink>
-          <FooterItemLink href="/contact">Contact</FooterItemLink>
         </ul>
       </div>
     </footer>

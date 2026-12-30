@@ -107,15 +107,7 @@ const AboutSection = () => {
             différents flux anglophones.
           </p>
           <p className="mt-6">
-            Vous pouvez me contacter sur l&apos;un de mes réseaux ou depuis mon
-            formulaire de{" "}
-            <Link
-              href="/contact"
-              className="decoration-primary underline underline-offset-2 hover:text-primary focus-visible-ring rounded-sm"
-            >
-              contact
-            </Link>
-            .
+            Vous pouvez me contacter sur l&apos;un de mes réseaux.
           </p>
           <div className="max-sm:space-x-4 max-sm:mt-4">
             <TooltipProvider>

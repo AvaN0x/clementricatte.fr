@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/tooltip";
 import { PageBackground } from "@/components/layout/PageBackground";
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -19,6 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
+  // Disabled: remove this return to reactivate the contact page.
+  notFound();
+
   return (
     <>
       <PageBackground className="flex items-center">

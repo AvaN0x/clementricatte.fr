@@ -27,5 +27,4 @@ export const HEADER_LINKS: HeaderLinks = [
       },
     ],
   },
-  { text: "Contact", href: "/contact" },
 ];

@@ -3,7 +3,6 @@ import type { MetadataRoute } from "next";
 
 const staticRoutes = [
   { url: "", priority: 1 },
-  { url: "/contact", priority: 0.8 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

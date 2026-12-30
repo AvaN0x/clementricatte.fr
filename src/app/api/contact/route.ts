@@ -3,6 +3,12 @@ import { ContactFormSchema } from "@/services/contact.schema";
 export const runtime = "edge";
 
 export async function POST(request: Request) {
+  // Disabled: remove this return to reactivate the contact endpoint.
+  return Response.json(
+    { success: false, error: "Contact form is disabled." },
+    { status: 410 },
+  );
+
   let body;
   try {
     body = await request.json();
@@ -10,7 +16,7 @@ export async function POST(request: Request) {
     // The request was not a JSON
     return Response.json(
       { success: false, error: "Expected a JSON body." },
-      { status: 400 }
+      { status: 400 },
     );
   }
 
@@ -23,7 +29,7 @@ export async function POST(request: Request) {
           .map((e) => e.path + ": " + e.message)
           .join("; "),
       },
-      { status: 400 }
+      { status: 400 },
     );
   }
 
@@ -68,7 +74,7 @@ export async function POST(request: Request) {
         error:
           "Une erreur est survenue lors de la livraison de votre message. Veuillez réessayer.",
       },
-      { status: 400 }
+      { status: 400 },
     );
   }
 
